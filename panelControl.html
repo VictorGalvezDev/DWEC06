@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel</title>
+    <style>
+        /* Panel de seguridad */
+        /* ---------------------------------------------------------------------------------------------- */
+        .container {
+            background-color: #f2f2f2f2;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .borde {
+            border: 5px solid;
+            border-radius: 10%;
+            border-color: #464646;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        .carcasa {
+            background-color: #dfdefd;
+            padding: 20px;
+            border: 10px solid;
+            border-radius: 10px;
+        }
+
+        .panel {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            justify-content: center;
+            place-items: center;
+        }
+
+        .boton {
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            font-weight: bold;
+            font-size: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        .boton:hover {
+            cursor: pointer;
+        }
+        .azul {
+            background-color: #78a8f3;
+        }
+
+        input {
+            text-align: right;
+            max-width: 90px;
+            margin-inline: 10px;
+            height: 30px;
+            font-size: 20px;
+        }
+
+        .input-container {
+            display: flex;
+            justify-content: flex-end;
+        }
+        .boton-validar {
+            width: auto !important;
+            padding-inline: 10px;
+            grid-column: span 2;
+        }
+
+
+        /* Loteria */
+        /* ---------------------------------------------------------------------------------------------- */
+
+    </style>
+    <script src="panelControl.js" defer></script>
+</head>
+<body>
+</body>
+
+</html>
